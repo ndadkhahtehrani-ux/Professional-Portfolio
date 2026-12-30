@@ -32,13 +32,8 @@
     color: var(--text);
   }
 
-  a {
-    color: var(--accent);
-    text-underline-offset: 4px;
-  }
-
+  a { color: var(--accent); text-underline-offset: 4px; }
   a:hover { color: var(--text); }
-
   a:focus-visible, summary:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 4px;
@@ -88,9 +83,7 @@
     margin: 0;
   }
 
-  h1 {
-    font-size: clamp(42px, 6vw, 72px);
-  }
+  h1 { font-size: clamp(42px, 6vw, 72px); }
 
   h2 {
     font-size: clamp(30px, 4vw, 40px);
@@ -183,9 +176,7 @@
     color: var(--text);
   }
 
-  .btn:hover {
-    background: var(--soft);
-  }
+  .btn:hover { background: var(--soft); }
 
   .primary {
     background: var(--text);
@@ -209,7 +200,6 @@
   }
 
   .education strong { display: block; }
-
   .education p { margin-bottom: 16px; }
 
   .project-grid, .skill-grid {
@@ -217,6 +207,10 @@
     grid-template-columns: repeat(3, minmax(0,1fr));
     gap: 18px;
     align-items: start;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
   }
 
   .project {
@@ -234,7 +228,6 @@
   }
 
   .project h3 { font-size: 20px; }
-
   .project p, .project li { font-size: 14px; }
 
   .tags {
@@ -292,7 +285,6 @@
   }
 
   .resume h2 { margin-bottom: 10px; }
-
   .resume .buttons { margin: 0; }
 
   .contact-links {
@@ -335,7 +327,6 @@
     }
 
     nav { gap: 12px; }
-
     section { padding: 32px 0; }
 
     .hero, .about-grid, .project-grid, .skill-grid {
@@ -400,7 +391,8 @@
           Explore my projects
         </a>
 
-        <a class="btn" href="resume.pdf"
+        <a class="btn"
+           href="Nasrin_Tehrani_Resume.pdf"
            target="_blank" rel="noopener">
           View résumé
         </a>
@@ -409,7 +401,8 @@
 
     <figure class="portrait">
       <span aria-hidden="true">NT</span>
-      <img src="profile.jpg"
+
+      <img src="Photo.jpeg"
            alt="Portrait of Nasrin Tehrani"
            onerror="this.style.display='none'">
     </figure>
@@ -460,9 +453,11 @@
 
     <div class="project-grid">
 
+      <!-- Project 1 -->
       <article class="project">
         <p class="category">Business analytics</p>
-        <h3>Marketing Email Analytics</h3>
+
+        <h3>Email Subject-Line Analysis</h3>
 
         <p>
           Analyzed 1,816 marketing emails to
@@ -478,28 +473,129 @@
 
         <details>
           <summary>Project details</summary>
+
           <ul>
             <li>
-              Prepared and cleaned a sample from
-              a larger marketing email dataset.
+              Cleaned and combined campaign, purchase
+              and holiday data in Tableau Prep using
+              a sample from a 10 million-record dataset.
             </li>
+
             <li>
-              Used hypothesis testing and
-              logistic regression.
+              Evaluated open, click and purchase rates
+              using confidence intervals, hypothesis
+              testing and logistic regression.
             </li>
+
             <li>
-              Deadline-related wording was
-              associated with approximately
-              2.75 times the odds of an open.
-              Recommended A/B testing to
-              evaluate the relationship.
+              Deadline-related wording was associated
+              with approximately 2.75 times the odds
+              of an open. Recommended A/B testing
+              to evaluate the relationship.
             </li>
           </ul>
         </details>
       </article>
 
+      <!-- Project 2 -->
+      <article class="project">
+        <p class="category">
+          Business analytics · Group project
+        </p>
+
+        <h3>Business Decision Analysis Using Tableau</h3>
+
+        <p>
+          Evaluated 12 location and time-slot
+          alternatives for a four-week retail pop-up
+          pilot under an $18,000 budget using a
+          course-provided synthetic dataset.
+        </p>
+
+        <div class="tags">
+          <span>Tableau</span>
+          <span>Data visualization</span>
+          <span>Sensitivity analysis</span>
+        </div>
+
+        <details>
+          <summary>Project details</summary>
+
+          <ul>
+            <li>
+              Analyzed 192 option-week records
+              to evaluate potential customer exposure,
+              traffic variability and operating costs.
+            </li>
+
+            <li>
+              Compared the two finalists across
+              12 shared complete weeks; each had
+              higher passage activity in six weeks.
+            </li>
+
+            <li>
+              Our team recommended a $17,500 pilot
+              with 32.4% lower historical traffic
+              variability (standard deviation)
+              and $500 lower cost than the leading
+              alternative.
+            </li>
+
+            <li>
+              My contribution: data analysis using
+              Tableau and the project brief.
+            </li>
+
+            <li>
+              Passage events are not unique customers
+              or sales; the recommendation was not
+              a forecast.
+            </li>
+          </ul>
+        </details>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project">
+        <p class="category">Data management</p>
+
+        <h3>S&amp;P 500 Stock Database</h3>
+
+        <p>
+          Designed a relational database using
+          S&amp;P 500 stock data and wrote SQL
+          queries to analyze stock information.
+        </p>
+
+        <div class="tags">
+          <span>MySQL</span>
+          <span>SQL</span>
+          <span>Financial data</span>
+        </div>
+
+        <details>
+          <summary>Project details</summary>
+
+          <ul>
+            <li>
+              Designed a relational database in
+              MySQL Workbench using primary and
+              foreign keys.
+            </li>
+
+            <li>
+              Wrote SQL queries to join tables
+              and analyze stock information.
+            </li>
+          </ul>
+        </details>
+      </article>
+
+      <!-- Project 4 -->
       <article class="project">
         <p class="category">Financial analysis</p>
+
         <h3>Stock Market Investment Analysis</h3>
 
         <p>
@@ -515,15 +611,18 @@
 
         <details>
           <summary>Project details</summary>
+
           <ul>
             <li>
               Collected financial data using
               Bloomberg Terminal.
             </li>
+
             <li>
               Examined stock performance and
               price movements.
             </li>
+
             <li>
               Presented an investment recommendation
               based on the academic analysis.
@@ -531,39 +630,6 @@
           </ul>
         </details>
       </article>
-
-      <article class="project">
-        <p class="category">Data management</p>
-        <h3>Relational Database &amp; SQL Analysis</h3>
-
-        <p>
-          Worked with a MySQL relational database
-          and SQL queries to retrieve and analyze
-          financial data.
-        </p>
-
-        <div class="tags">
-          <span>MySQL</span>
-          <span>SQL</span>
-          <span>Financial data</span>
-        </div>
-
-        <details>
-          <summary>Project details</summary>
-          <ul>
-            <li>
-              Worked with relational database
-              concepts in MySQL.
-            </li>
-            <li>
-              Used SQL queries to retrieve
-              financial information for analysis.
-            </li>
-          </ul>
-        </details>
-      </article>
-
-      <!-- Additional academic projects can be added here. -->
 
     </div>
   </section>
@@ -575,6 +641,7 @@
     <div class="skill-grid">
       <div>
         <h3>Accounting &amp; finance</h3>
+
         <p>
           Financial reporting, reconciliations,
           cost and inventory analysis, Excel,
@@ -584,6 +651,7 @@
 
       <div>
         <h3>Data &amp; programming</h3>
+
         <p>
           Python, SQL, R, MySQL, Tableau,
           Tableau Prep
@@ -592,6 +660,7 @@
 
       <div>
         <h3>Analytical methods</h3>
+
         <p>
           Data cleaning, data visualization,
           hypothesis testing, logistic regression
@@ -602,26 +671,33 @@
 
   <!-- Resume -->
   <section id="resume">
+
     <div class="resume">
       <div>
         <h2>Résumé</h2>
-        <p>View or download my professional résumé.</p>
+
+        <p>
+          View or download my professional résumé.
+        </p>
       </div>
 
       <div class="buttons">
+
         <a class="btn primary"
-           href="resume.pdf"
+           href="Nasrin_Tehrani_Resume.pdf"
            target="_blank" rel="noopener">
           View PDF
         </a>
 
         <a class="btn"
-           href="resume.pdf"
+           href="Nasrin_Tehrani_Resume.pdf"
            download="Nasrin-Tehrani-Resume.pdf">
           Download PDF
         </a>
+
       </div>
     </div>
+
   </section>
 
   <!-- Contact Information -->
@@ -633,6 +709,7 @@
     </p>
 
     <div class="contact-links">
+
       <a href="mailto:ntehrani913@gmail.com">
         Email
       </a>
@@ -641,6 +718,7 @@
          target="_blank" rel="noopener">
         LinkedIn
       </a>
+
     </div>
   </section>
 
